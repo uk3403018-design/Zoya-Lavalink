@@ -9,11 +9,11 @@ plugins:
     allowDirectVideoIds: true
     allowDirectPlaylistIds: true
     clients:
-      - MUSIC
-      - ANDROID_VR
-      - WEB
-      - WEBEMBEDDED
+      - MWEB
       - TVHTML5EMBEDDED
+      - WEBEMBEDDED
+      - MUSIC
+      - WEB
 
 lavalink:
   plugins:
@@ -33,6 +33,8 @@ lavalink:
     frameBufferDurationMs: 5000
     opusEncodingQuality: 10
     resamplingQuality: HIGH
+    youtubeSearchEnabled: true
+    soundcloudSearchEnabled: true
 
 logging:
   level:
